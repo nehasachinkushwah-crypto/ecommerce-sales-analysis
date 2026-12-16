@@ -1,2 +1,2 @@
 # ecommerce-sales-analysis
-E-commerce Sales Analysis | Python Project - Analyzed e-commerce sales data using Python and Pandas. - Performed category-wise and city-wise sales analysis. - Identified top-performing products. - Created visualizations using Matplotlib.
+E-commerce Sales Analysis using Python, Pandas, and Matplotlib. Analyzed sales data to identify top-selling products, category-wise revenue, city-wise sales, and monthly sales trends through data visualization.
