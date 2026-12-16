@@ -1,0 +1,31 @@
+Date,Product_ID,Product,Category,Unit_Price,Quantity,City
+2026-01-03,P001,Laptop,Electronics,55000,1,Indore
+2026-01-05,P002,Headphones,Electronics,1800,3,Bhopal
+2026-01-07,P003,Office Chair,Furniture,6500,2,Dewas
+2026-01-10,P004,Notebook,Stationery,80,10,Indore
+2026-01-12,P005,Smartphone,Electronics,22000,1,Ujjain
+2026-01-15,P006,Desk,Furniture,8500,1,Bhopal
+2026-01-18,P007,Pen Pack,Stationery,120,8,Dewas
+2026-01-21,P008,Keyboard,Electronics,1400,2,Indore
+2026-01-24,P009,Water Bottle,Accessories,350,4,Ujjain
+2026-01-27,P010,Monitor,Electronics,12500,1,Bhopal
+2026-02-02,P011,Mouse,Electronics,650,3,Indore
+2026-02-04,P012,Bookshelf,Furniture,7200,1,Dewas
+2026-02-08,P013,Marker Set,Stationery,200,5,Ujjain
+2026-02-11,P014,Tablet,Electronics,18000,1,Bhopal
+2026-02-14,P015,Study Table,Furniture,5900,2,Indore
+2026-02-17,P016,Diary,Stationery,150,6,Dewas
+2026-02-20,P017,USB Drive,Electronics,550,4,Ujjain
+2026-02-23,P018,Lamp,Accessories,900,2,Bhopal
+2026-02-26,P019,Printer,Electronics,9800,1,Indore
+2026-02-28,P020,Cushion,Accessories,450,3,Dewas
+2026-03-02,P021,Laptop,Electronics,55000,1,Bhopal
+2026-03-05,P022,Headphones,Electronics,1800,2,Indore
+2026-03-08,P023,Office Chair,Furniture,6500,1,Ujjain
+2026-03-11,P024,Notebook,Stationery,80,15,Dewas
+2026-03-14,P025,Smartphone,Electronics,22000,2,Indore
+2026-03-17,P026,Desk,Furniture,8500,1,Bhopal
+2026-03-20,P027,Pen Pack,Stationery,120,12,Ujjain
+2026-03-23,P028,Keyboard,Electronics,1400,3,Dewas
+2026-03-26,P029,Water Bottle,Accessories,350,5,Indore
+2026-03-29,P030,Monitor,Electronics,12500,2,Bhopal
